@@ -1,1 +1,2 @@
-elasticsearch:8.19.23
+--platform=linux/arm64/v8 nginx:1.30.8-perl
+nginx:1.30.8-perl
