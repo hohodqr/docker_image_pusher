@@ -1,2 +1,2 @@
---platform=linux/arm64/v8 nginx:1.30.8-perl
-nginx:1.30.8-perl
+--platform=linux/arm64/v8 redis:6.2.24
+redis:6.2.24
